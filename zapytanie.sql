@@ -1,1 +1,0 @@
--- Ile samochodów jest w Filipinach
